@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анастасия Милова</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Pattaya&display=swap" rel="stylesheet">
+</head>
+    <body>
+        <div class="darkOverlay">
+            <header>
+                <h1>Анастасия Милова<h1>
+                <h2 class="h2InHeader">PHP &middot Laravel &middot JavaScript</h2>
+                <img class="myPhoto" src="images/me.jpeg" alt="...">
+            </header>
+            <main>
+                <div class="aboutSkills">
+                    <div class="skillsDescription">
+                        <h3 class="headerBtn"><span class="headerSkills">Soft-skills</span><span class="arrow">&#9660;</span></h3>
+                        <div class="skillsDescription_none hide">
+                            <ul>
+                                <li><span class="tick">&#10003;</span> Высокая обучаемость, способность самостоятельно осваивать технологии</li>
+                                <li><span class="tick">&#10003;</span> Аналитический склад ума. Умение работать с информацией, отделять главное от второстепенного и структурировать данные</li>
+                                <li><span class="tick">&#10003;</span> Навык декомпозициии задач</li>
+                                <li><span class="tick">&#10003;</span> Способность и умение эффективно работать в команде, задавать правильные вопросы</li>
+                                <li><span class="tick">&#10003;</span> Проактивность в решении проблем</li>
+                                <li><span class="tick">&#10003;</span> Усидчивость при дебаге, критичность к своему коду</li>
+                                <li><span class="tick">&#10003;</span> Интерес к новому, активное использование  AI для решения рутинных задач</li>
+                                <li><span class="tick">&#10003;</span> Бесконфликтность, грамотность, оптимизм и жизнелюбие</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="skillsDescription">
+                        <h3 class="headerBtn"><span class="headerSkills">Hard-skills</span><span class="arrow">&#9660;</span></h3>
+                        <div class="skillsDescription_none hide">
+                            <ul>
+                                <li><span class="tick">&#10003;</span> HTML. Семантическая вёрстка. Вёрстка по макетам Figma</li>
+                                <li><span class="tick">&#10003;</span> CSS3 (Flexbox, Grid). Навык адаптивной вёрстки. Bootstrap. Анимации</li>
+                                <li><span class="tick">&#10003;</span> Начальный JavaScript</li>
+                                <li><span class="tick">&#10003;</span> PHP. ООП. MVC. Laravel (Eloquent ORM, Migrations, Routing, Blade Templates)</li>
+                                <li><span class="tick">&#10003;</span> SQL. MySql. Проектирование баз данных. Связывание таблиц</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <h2 class="projectsHeader">Проекты:</h2>
+                <div class="projects">
+                    <div class="project">
+                        <h4 class="projectName">Календарь-планировщик дел</h4>
+                        <div class="projectLinksContainer">
+                            <p class="projectHeaderLink screenshotsLink">Скриншоты</p>
+                            <p class="projectHeaderLink descriiptionLink">Описание</p>
+                            <p class="projectHeaderLink"><a href="https://github.com/MAV1703/planner">gitHub</a></p>
+                        </div>
+                        <div class="projectBody">
+                            <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                    <img src="/images/screenshots/calendar/sep.png" class="d-block w-100 screenshotImg" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                    <img src="/images/screenshots/calendar/nov.png" class="d-block w-100 screenshotImg" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                    <img src="/images/screenshots/calendar/oct.png" class="d-block w-100 screenshotImg" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                    <img src="/images/screenshots/calendar/aug2.png" class="d-block w-100 screenshotImg" alt="...">
+                                    </div><div class="carousel-item">
+                                    <img src="/images/screenshots/calendar/jan.png" class="d-block w-100 screenshotImg" alt="...">
+                                    </div><div class="carousel-item">
+                                    <img src="/images/screenshots/calendar/aug3.png" class="d-block w-100 screenshotImg" alt="...">
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"  data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Предыдущий</span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"  data-bs-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Следующий</span>
+                            </button>
+                        </div>
+                        <div class="projectDescription none">
+                            <p class="projectDescriptionText">Интерактивный календарь-планировщик дел на Laravel. Реализована авторизация через кастомизированную Breeze, динамическая смена фонов по месяцам и визуализация задач (сроки, просроченные дела). Управление делами — полностью на ванильном JavaScript без перезагрузки страницы. Планируется переход на Livewire для серверной синхронизации данных в реальном времени. 
+                                    <h6>Стек технологий:</h6>
+                                <ul class="projectDescriptionUl">
+                                    <li><span class="tick">&#10003;</span>Backend: PHP 8.x, Laravel MVC, Eloquent ORM</li>
+                                    <li><span class="tick">&#10003;</span>Аутентификация: Laravel Breeze </li>
+                                    <li><span class="tick">&#10003;</span>Frontend: Vanilla JS , CSS3</li>
+                                    <li><span class="tick">&#10003;</span>База данных: MySQL</li>
+                                    <li><span class="tick">&#10003;</span>Планируемые технологии: Livewire (для реактивного обновления интерфейса)</li>
+                                    <li><span class="tick">&#10003;</span>Связи моделей: User ↔ Task (один ко многим)</li>
+                                </ul>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project">
+                        <h4 class="projectName">Социальная сеть "Гильдия кодеров"</h4>
+                        <div class="projectLinksContainer">
+                            <p class="projectHeaderLink screenshotsLink">Скриншоты</p>
+                            <p class="projectHeaderLink descriiptionLink">Описание</p>
+                            <p class="projectHeaderLink"><a href="https://github.com/MAV1703/coders-guild">gitHub</a></p>
+                        </div>
+                        <div class="projectBody">
+                            <div id="carouselExampleControls1" class="carousel slide" data-bs-ride="carousel">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                    <img src="/images/screenshots/coders-guild/friendship.png" class="d-block w-100 screenshotImg" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                    <img src="/images/screenshots/coders-guild/page1.png" class="d-block w-100 screenshotImg" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                    <img src="/images/screenshots/coders-guild/register.png" class="d-block w-100 screenshotImg" alt="...">
+                                    </div>
+                                    <div class="carousel-item">
+                                    <img src="/images/screenshots/coders-guild/post.png" class="d-block w-100 screenshotImg" alt="...">
+                                    </div><div class="carousel-item">
+                                    <img src="/images/screenshots/coders-guild/searching2.png" class="d-block w-100 screenshotImg" alt="...">
+                                    </div><div class="carousel-item">
+                                    <img src="/images/screenshots/coders-guild/searching.png" class="d-block w-100 screenshotImg" alt="...">
+                                    </div><div class="carousel-item">
+                                    <img src="/images/screenshots/coders-guild/page2.png" class="d-block w-100 screenshotImg" alt="...">
+                                    </div><div class="carousel-item">
+                                    <img src="/images/screenshots/coders-guild/post2.png" class="d-block w-100 screenshotImg" alt="...">
+                                    </div><div class="carousel-item">
+                                    <img src="/images/screenshots/coders-guild/searchtags.png" class="d-block w-100 screenshotImg" alt="...">
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls1"  data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Предыдущий</span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls1"  data-bs-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Следующий</span>
+                            </button>
+                        </div>
+                        <div class="projectDescription none">
+                            <p class="projectDescriptionText">Геймифицированная социальная сеть для программистов на Laravel. задумана как площадка для общения и обмена опытом. Реализована аутентификация через кастомизированную Breeze, заполнение профиля с автоматической подстановкой аватарки по выбранной специализации (фронтенд, бэкенд и др.). Пользователи могут искать друзей по фильтрам, отправлять заявки в друзья и управлять ими. Поддерживается постинг записей с картинками («мастерская»), добавление тегов к записям и поиск по ним. Проект был утерян до завершения разработки. На gitHub представлены немногочисленные сохранившиеся файлы  вне структуры проекта.
+                                <h6>Стек технологий:</h6>
+                                <ul class="projectDescriptionUl">
+                                    <li><span class="tick">&#10003;</span>Backend: PHP 8.x, Laravel MVC, Eloquent ORM</li>
+                                    <li><span class="tick">&#10003;</span>Аутентификация:  Laravel Breeze</li>
+                                    <li><span class="tick">&#10003;</span>Frontend: CSS3</li>
+                                    <li><span class="tick">&#10003;</span>База данных: MySQL</li>
+                                    <li><span class="tick">&#10003;</span>Связи моделей:  User ↔ Friendship (many-to-many), User ↔ Profile (one-to-one), Post ↔ Tag (many-to-many), Post ↔ Picture (one-to-many)</li>
+                            </p>
+                        </div>
+                    </div>
+                </div><div class="project">
+                        <h4 class="projectName">Kitchen-guid</h4>
+                        <div class="projectLinksContainer">
+                            <p class="projectHeaderLink screenshotsLink">Скриншоты</p>
+                            <p class="projectHeaderLink descriiptionLink">Описание</p>
+                            <p class="projectHeaderLink"><a href="">gitHub</a></p>
+                        </div>
+                        <div class="projectBody">
+                            <div id="carouselExampleControls2" class="carousel slide" data-bs-ride="carousel">
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                    <img src="/images/screenshots/kitchen-guid/background.png" class="d-block w-100 screenshotImg" alt="...">
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls2"  data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Предыдущий</span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls2"  data-bs-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Следующий</span>
+                            </button>
+                        </div>
+                        <div class="projectDescription none">
+                            <p class="projectDescriptionText">Проект задумывается как кулинарный гид и менеджер холодильника на Laravel. Поможет контролировать сроки годности продуктов и каждый день решать вечный вопрос: "что готовим сегодня?". Гид предложит варианты блюд других пользователей, исходя из набора продуктов в виртуальном холодильнике, и сохранит любимые рецепты в удобной электронной кулинарной книге.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+                    <h2 class="connectHeader">Связаться со мной:</h2>
+                    <div id="contact" class="contact-section">
+                        <form id="contactForm" action="https://formspree.io/f/xqpzpyvb" method="POST">
+                            <input  id="name" name="name" required placeholder="Ваше имя">
+                            <input type="email" id="email" name="_replyto" required placeholder="Email для ответа">
+                            <textarea id="message" name="message" rows="5" placeholder="Ваше сообщение" required></textarea></br>
+                            <button type="submit">Отправить сообщение</button>
+                        </form>
+                        <div id="statusMessage"></div>
+            </main>
+
+        <footer>
+            <div class="iconsContainer">
+                <a href="https://t.me/Jenny_Doe"><img class="icon" src="images/icons/telegram.png" alt="..."></a>
+                <a href="https://max.ru/u/f9LHodD0cOLYnl3IqAgJ8hUYPS-xY0jFzUzYjAyHQaZjHNvf48mn7fZzfy4"><img class="icon max" src="images/icons/max.png" alt="..."></a>
+            </div>
+            <h5 class="footerHeader">&middot &middot &middot Eat &middot &middot &middot Sleep &middot &middot &middot Code &middot &middot &middot Repeat &middot &middot &middot</h5>
+        </footer>
+        </div>
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
